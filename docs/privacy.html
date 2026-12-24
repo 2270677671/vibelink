@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy — VibeLink</title>
+  <style>
+    :root {
+      --ink: #070B16;
+      --panel: #0E1629;
+      --border: rgba(186, 230, 253, 0.14);
+      --text: #F0F9FF;
+      --muted: #94A3B8;
+      --mint: #7DD3FC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--ink);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 36px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; text-decoration: none; color: var(--text); }
+    .logo { width: 32px; height: 32px; border-radius: 9px; background: var(--mint); color: var(--ink); display: grid; place-items: center; font-weight: 900; font-size: 13px; }
+    .lang-btn { color: var(--muted); background: none; border: none; cursor: pointer; font-size: 14px; }
+    .lang-btn:hover { color: var(--mint); }
+    article { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 28px; }
+    h1 { margin-top: 0; font-size: 28px; }
+    h2 { font-size: 18px; color: var(--mint); margin-top: 24px; }
+    p, li { color: var(--muted); font-size: 15px; }
+    strong { color: var(--text); }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; color: var(--text); }
+    a { color: var(--mint); text-decoration: none; }
+    [data-lang="zh"] { display: none; }
+    body.zh [data-lang="en"] { display: none; }
+    body.zh [data-lang="zh"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span class="logo">&lt;/&gt;</span><span>VibeLink</span></a>
+      <button class="lang-btn" id="toggleLang" type="button">中文 / EN</button>
+    </header>
+
+    <article data-lang="en">
+      <h1>Privacy Policy</h1>
+      <p><strong>Effective Date:</strong> December 2026</p>
+      <p>VibeLink (iOS) and VibeLinkMac (macOS) are designed as privacy-first remote-control tools for iPhone-to-Mac and Mac-to-Mac workflows. <strong>You can use VibeLink completely without creating an account</strong> via Guest mode (local Wi-Fi QR codes or temporary 8-character Match Codes). We include zero third-party analytics SDKs and zero advertising trackers, and <strong>zero screen video, system audio, transferred files, laser pointer trails, clipboard content, or keyboard/mouse input is ever stored or logged by any server</strong>—remote relay streams are end-to-end encrypted so relay servers can never inspect them, and optional Cloud AI requests (Vision Agent, 1-Tap AI Summary &amp; Error Debugger, and optional Smart Screen Watch AI mode) are processed transiently in real time only when explicitly enabled or triggered.</p>
+
+      <h2>1. Optional Account, Device Registry, Billing &amp; AI Usage Counter</h2>
+      <p>Creating a VibeLink account is <strong>strictly optional</strong>. You can continue using VibeLink completely without an account using Guest mode over local Wi-Fi QR pairing or temporary 8-character Match Codes.</p>
+      <p>If you choose to register an optional VibeLink account (for one-tap access to your registered Macs across iPhone-to-Mac and Mac-to-Mac sessions), VibeLink stores only the minimum data needed for authentication and your device list:</p>
+      <ul>
+        <li><strong>Account Credentials &amp; Profile:</strong> Your email address, display name, and a salted <code>PBKDF2-HMAC-SHA256</code> password hash. Your plaintext password is never stored.</li>
+        <li><strong>Session Tokens:</strong> Stored as one-way hashes server-side and kept on-device exclusively in the <strong>Apple Keychain</strong> (non-synchronizable, protected by device unlock).</li>
+        <li><strong>Registered Mac Metadata:</strong> Device name, hardware model, online/sharing status, and last-seen timestamp for Macs where you sign in.</li>
+        <li><strong>Monthly Cloud AI Quota Counter (<code>ai_usage</code>):</strong> To apply fair monthly Cloud AI allowances (<strong>10 free monthly AI credits</strong> on Free Basic or <strong>300 monthly AI credits</strong> on VibeLink Pro, resetting each calendar month), VibeLink maintains only a non-sensitive counter record (<code>ai_usage</code>) storing the calendar month and request count associated with your account or anonymous device identifier. <strong>No prompts, screenshots, summaries, error logs, or AI responses are ever stored in <code>ai_usage</code> or any server database.</strong></li>
+      </ul>
+      <p><strong>In-App Purchases &amp; Auto-Renewable Subscriptions (VibeLink Pro):</strong> <strong>VibeLink Pro</strong> is offered as an <strong>Auto-Renewable Subscription</strong> at <strong>$9.99/month</strong> (<code>com.vibelink.pro.monthly</code>) or <strong>$79.99/year</strong> (<code>com.vibelink.pro.yearly</code>, Save 33%, Family Sharing supported). All payments and renewals are processed exclusively by <strong>Apple In-App Purchase (StoreKit 2)</strong>; VibeLink never sees, processes, or stores payment card or billing details. Subscriptions renew automatically unless canceled at least 24 hours before the end of the current period, and you can manage or cancel your subscription anytime via <strong>Apple Account &rarr; Subscriptions</strong> (on iPhone Settings or Mac App Store Account Settings). Subscribing on iPhone works immediately even <strong>without</strong> creating a VibeLink account. If you choose to sign into an optional VibeLink account to sync Pro across your iPhone and Mac, VibeLink stores only the non-sensitive plan status (<code>pro</code>), platform source, subscription expiration timestamp (if applicable), and Apple <code>originalTransactionId</code> to verify active entitlement and prevent duplicate sharing across unrelated accounts; deleting your account via <strong>Account &rarr; Delete Account</strong> immediately purges this record too, and you can always restore an active Apple subscription via <strong>Restore Purchases</strong>.</p>
+      <p><strong>Ephemeral RAM-Only Codes:</strong> Ephemeral pairing codes and 8-character Match Codes (available for both signed-in and Guest sessions) are held <strong>strictly in server RAM only</strong>—never written to disk—automatically expire, and are immediately wiped when sharing stops or when you log out.</p>
+      <p><strong>Zero Media Retention &amp; Zero Tracking:</strong> Zero remote-session screen video, system audio, 5G File Drop transfers, Visual Window Gallery thumbnails, Live Neon Laser Pointer coordinates, clipboard content, or keyboard/mouse input is ever stored, logged, or inspected by our relay servers (and optional Cloud AI screenshots, Smart Screen Watch snapshots, and AI Screen Summary requests are processed transiently in real time and never stored, logged, or used for model training). Account and <code>ai_usage</code> records are used exclusively for app functionality (authentication, your device list, monthly AI quota tracking, and optional Pro subscription sync), are <strong>never used for tracking</strong>, and are <strong>never sold or shared with third parties</strong>.</p>
+
+      <h2>2. Permanent Account Deletion</h2>
+      <p>If you have created an optional VibeLink account, you can permanently delete your account and all associated session tokens, registered device entries, synced Pro subscription entitlement records, monthly <code>ai_usage</code> counter records, and active RAM-only pairing or Match Codes at any time directly inside the app (on iOS or macOS) via <strong>Account &rarr; Delete Account</strong>.</p>
+      <p>Deletion executes an <strong>instant, permanent server-side purge with no waiting period</strong> and immediately removes your local session token from the Apple Keychain. Because Apple manages App Store billing directly, deleting a VibeLink account does not automatically cancel an active Apple subscription—please manage or cancel auto-renewal anytime in <strong>Apple Account &rarr; Subscriptions</strong>. You can also remove individual registered devices from your device list at any time, continue using VibeLink in Guest mode after deleting your account, and always restore an active Apple subscription via <strong>Restore Purchases</strong>.</p>
+
+      <h2>3. Local Network, VibeLink Cloud Relay (Pro), 5G File Drop &amp; End-to-End Encryption</h2>
+      <p>When you start sharing on Mac, VibeLinkMac generates an ephemeral 256-bit pairing key kept in memory only. On the same Wi-Fi, your iPhone or another Mac discovers the host Mac via Bonjour (<code>_vibelink._tcp</code>) and connects directly over TLS 1.2 PSK. When connecting over 5G or different networks, <strong>VibeLink Cloud Relay (Pro)</strong> automatically routes traffic through built-in, zero-config, zero-knowledge blind relay nodes—no server URLs or relay tokens are ever required. Both endpoints derive fresh per-session ephemeral directional <strong>AES-256-GCM</strong> keys via <strong>HKDF-SHA256</strong> (with authenticated room binding and anti-replay counters). Our relay servers never possess decryption keys, only forward opaque ciphertext, and never see, decrypt, store, or log your screen frames, Visual Window Gallery thumbnails, Live Neon Laser Pointer trails, optional system audio, manual clipboard transfers, or keyboard/mouse input. Stopping sharing immediately discards the session key, wipes any active Match Code from server RAM, and invalidates the QR code.</p>
+      <p><strong>5G File Drop (End-to-End Encrypted):</strong> When you explicitly send photos, documents, or other files from your iPhone to your Mac using <strong>5G File Drop</strong>, file chunks travel strictly inside your active end-to-end encrypted session (direct TLS 1.2 PSK on local Wi-Fi or per-session AES-256-GCM over Cloud Relay) and are saved directly to <code>~/Downloads/VibeLink/</code> on your Mac (with optional local file path copy to your Mac clipboard). <strong>Transferred files are never decrypted, inspected, cached, or stored on VibeLink relay servers.</strong></p>
+
+      <h2>4. Permissions &amp; On-Device Privacy Controls</h2>
+      <ul>
+        <li><strong>Camera (iOS):</strong> Used exclusively to scan the pairing QR code displayed on your Mac. Camera frames are processed on-device and are never saved or transmitted.</li>
+        <li><strong>Photos &amp; Files (iOS, optional — 5G File Drop):</strong> Accessed only when you explicitly select a photo or file via the system picker to transfer via <strong>5G File Drop</strong> over your end-to-end encrypted session directly to <code>~/Downloads/VibeLink/</code> on your Mac. VibeLink never scans or uploads your photo library or files in the background.</li>
+        <li><strong>Microphone &amp; Speech Recognition (iOS, optional):</strong> Used only when you tap the Voice button to convert spoken commands or dictation into local actions or text via Apple's Speech framework, using on-device recognition whenever supported by iOS. Raw audio is never stored or uploaded to VibeLink servers; only the resulting text prompt is transmitted over TLS if you explicitly trigger an optional Cloud AI task.</li>
+        <li><strong>Local Network (iOS &amp; macOS):</strong> Used exclusively to discover and communicate directly between your paired devices (iPhone and Mac, or Mac and Mac) on the same Wi-Fi network.</li>
+        <li><strong>Screen Recording &amp; Optional System Audio (macOS):</strong> Used only while sharing is active to capture your selected full display or checked windows for hardware-accelerated H.264 video, JPEG frames, and <strong>Visual Window Gallery</strong> preview thumbnails streamed end-to-end encrypted to your paired iPhone or Mac (and, strictly when you explicitly trigger or enable a Cloud AI feature such as AI Vision Agent, 1-Tap AI Summary &amp; Error Debugger, or Smart Screen Watch AI mode, to capture a screenshot of the shared target for transient real-time analysis). <strong>Optional Mac System Audio Streaming</strong> is disabled by default; only when you explicitly tap the Speaker button on the controlling device is Mac system audio captured via ScreenCaptureKit, compressed with AAC, and streamed end-to-end encrypted directly to your paired device (never recorded, stored, or uploaded).</li>
+        <li><strong>Accessibility / Control (macOS, optional):</strong> Used only when you explicitly turn on remote control to focus the selected window and deliver clicks, scrolls, text, or key shortcuts (including Macro Deck shortcuts). VibeLink never monitors your clipboard in the background.</li>
+        <li><strong>Manual One-Tap Clipboard Sync (iOS &amp; macOS):</strong> VibeLink <strong>never</strong> reads or monitors your clipboard in the background. Clipboard text is transferred over your end-to-end encrypted session between paired devices only when you explicitly tap <strong>Pull Mac Clipboard</strong> or <strong>Send Clipboard to Mac</strong> (or when you opt to copy a newly received 5G File Drop local path on Mac).</li>
+        <li><strong>Live Neon Laser Pointer &amp; Privacy Curtain (macOS):</strong> <strong>Live Neon Laser Pointer</strong> renders a temporary local neon annotation overlay on your Mac display while you draw from your iPhone, without storing coordinates or clicking your windows. <strong>Privacy Curtain</strong> displays a local black overlay window on your Mac screen to prevent shoulder surfing while keeping remote streaming active. Both overlays run locally on your Mac with zero server storage.</li>
+      </ul>
+
+      <h2>5. VibeLink Cloud AI (Vision Agent, 1-Tap Summary &amp; Debugger, Smart Screen Watch)</h2>
+      <p>VibeLink includes built-in, zero-config managed Cloud AI powered by our cloud AI proxy—no third-party API keys, custom model URLs, or manual setup are required. Free Basic includes <strong>10 monthly AI credits</strong> and VibeLink Pro includes <strong>300 monthly AI credits</strong>, tracked solely via the non-sensitive monthly <code>ai_usage</code> counter (month + count only). All Cloud AI features are <strong>opt-in and never capture or upload screenshots in the background</strong> unless explicitly enabled or triggered:</p>
+      <ul>
+        <li><strong>Cloud AI Vision Agent:</strong> Disabled by default. Strictly when you enable the AI toggle and explicitly trigger a voice or text task, VibeLinkMac sends an annotated JPEG screenshot of your shared target along with your prompt over encrypted <strong>TLS</strong> to return concrete UI actions (clicks, typing, or shortcuts).</li>
+        <li><strong>1-Tap AI Screen Summary &amp; Error Debugger Workflows:</strong> Triggered only when you explicitly tap a workflow button (such as Summarize Screen, Explain Terminal Error, or Fix/Approve IDE Prompt). The active shared frame is sent transiently over <strong>TLS</strong> to return a concise summary or error diagnosis directly to your device.</li>
+        <li><strong>Smart Screen Watch:</strong> Disabled by default. Monitors your shared screen locally on Mac for task completion, stillness, or visual changes to alert your phone during long builds or AI coding sessions. Strictly when you explicitly enable Smart Screen Watch's optional <strong>AI Watch mode</strong> are screenshots analyzed transiently in real time over <strong>TLS</strong> to classify and describe what completed or stalled.</li>
+      </ul>
+      <p><strong>Transient Real-Time Processing Only:</strong> Across all Cloud AI features, <strong>screenshots, Smart Screen Watch frames, prompts, summaries, and diagnostics are processed transiently in real time solely to fulfill your active request—they are never stored, never logged, never shared for advertising, and never used for AI model training.</strong> You can tap <strong>Stop</strong> to halt any active AI task immediately or turn off Smart Screen Watch and AI toggles at any time.</p>
+
+      <h2>6. Contact</h2>
+      <p>If you have questions about this Privacy Policy, please reach out via the <a href="support.html">Support page</a>.</p>
+    </article>
+
+    <article data-lang="zh">
+      <h1>隐私政策</h1>
+      <p><strong>生效日期：</strong>2026 年 12 月</p>
+      <p>VibeLink（iOS）与 VibeLinkMac（macOS）是隐私优先的远程操控工具，支持 iPhone 控 Mac 与 Mac 控 Mac。<strong>你完全无需注册账号即可使用 VibeLink</strong>（访客模式支持局域网 Wi-Fi 扫码直连与临时 8 位匹配码）。我们未集成任何第三方统计、崩溃上报或广告追踪 SDK，且<strong>服务器绝不存储或记录你的屏幕视频、系统音频、传输文件、激光笔轨迹、剪贴板内容或键鼠输入指令</strong>——远程中继流全程端到端加密，服务器无法窥视；可选的云端 AI 请求（AI 视觉代理、一键 AI 总结与排错工作流，以及智能盯屏哨兵的可选 AI 模式）严格仅在你主动开启或触发时实时瞬态处理，绝不留存。</p>
+
+      <h2>1. 可选账号、设备注册表、订阅计费与 AI 额度计数</h2>
+      <p>注册 VibeLink 账号<strong>完全可选</strong>。你可以始终在未登录的访客模式下通过局域网 Wi-Fi 扫码或临时 8 位匹配码使用 VibeLink。</p>
+      <p>仅当你主动选择注册可选账号（用于跨 iPhone 控 Mac 及 Mac 控 Mac 场景的「我的 Mac」一键连接）时，VibeLink 才会保存实现账号登录与设备列表所需的最小化信息：</p>
+      <ul>
+        <li><strong>账号凭据与基础资料：</strong>你的电子邮箱地址、显示名称，以及加盐的 <code>PBKDF2-HMAC-SHA256</code> 密码哈希（绝不存储明文密码）。</li>
+        <li><strong>会话令牌：</strong>服务端仅保存单向哈希值，设备端仅加密存储于本机 <strong>Apple 钥匙串（Keychain）</strong>中（不同步至云端，受设备解锁保护）。</li>
+        <li><strong>已注册 Mac 元数据：</strong>仅包含你已登录 Mac 的设备名称、机型、在线/共享状态与最后活跃时间戳。</li>
+        <li><strong>月度云端 AI 额度计数器（<code>ai_usage</code>）：</strong>为保障公平的月度云端 AI 额度（免费基础版 <strong>10 次/月</strong>、VibeLink Pro 会员 <strong>300 次/月</strong>，按自然月重置），VibeLink 仅保存一条非敏感的月度计数记录（<code>ai_usage</code>），其中<strong>仅包含自然月份与已用次数</strong>（关联至你的账号或匿名设备标识）。<strong>绝不在 <code>ai_usage</code> 或任何服务器数据库中保存你的提示词、截图、总结内容或报错日志。</strong></li>
+      </ul>
+      <p><strong>应用内购买与自动续期订阅（VibeLink Pro）：</strong><strong>VibeLink Pro</strong> 以<strong>自动续期订阅（Auto-Renewable Subscription）</strong>形式提供，支持 <strong>$9.99/月</strong>（<code>com.vibelink.pro.monthly</code>）或 <strong>$79.99/年</strong>（<code>com.vibelink.pro.yearly</code>，立省 33%，支持 Apple 家人共享）。所有扣费与续期均完全由 <strong>Apple 应用内购买（StoreKit 2）</strong>处理，VibeLink 绝不会查看、处理或存储你的银行卡或账单详情。除非在当前计费周期结束前至少 24 小时取消，订阅将自动续期；你可随时通过<strong>「Apple 账号 &rarr; 订阅（Subscriptions）」</strong>（iPhone 系统设置或 Mac App Store 账户设置）管理方案或取消订阅。在 iPhone 上订阅 Pro <strong>无需</strong>注册 VibeLink 账号即可立即生效；若你选择登录可选的 VibeLink 账号以在 iPhone 与 Mac 之间同步 Pro 权益，VibeLink 仅保存非敏感的订阅状态（<code>pro</code>）、购买平台来源、订阅到期时间戳（如适用）与 Apple <code>originalTransactionId</code>，用于校验有效权益并防止同一订阅被重复绑定至多个无关账号。通过<strong>「账号 &rarr; 删除账号（Account &rarr; Delete Account）」</strong>删除账号时，该权益同步记录也会一并立即彻底清除，且你随时可通过<strong>「恢复购买（Restore Purchases）」</strong>恢复有效的 Apple 订阅。</p>
+      <p><strong>仅驻留内存的临时配对码与匹配码：</strong>临时配对码与 8 位短匹配码（已登录用户与访客模式均支持）<strong>严格仅保存在服务器内存（RAM）中</strong>，绝不写入磁盘，到期自动失效，并在停止共享或退出登录时立即彻底清除。</p>
+      <p><strong>零内容留存与零追踪：</strong>中继服务器绝不存储、记录或审查任何远程会话的屏幕画面、系统音频、5G 隔空传输文件、可视化窗口画廊缩略图、霓虹激光笔坐标、剪贴板内容或键鼠输入（可选的云端 AI 视觉代理截图、智能盯屏哨兵抓拍与 AI 屏幕总结请求仅在开启/触发时实时瞬态处理，绝不存储、绝不记日志、绝不用于模型训练）。账号与 <code>ai_usage</code> 数据仅用于应用核心功能（身份验证、设备列表、月度 AI 额度计数与可选的 Pro 订阅同步），<strong>绝不用于跨应用追踪</strong>，也<strong>绝不向第三方出售或共享</strong>。</p>
+
+      <h2>2. 应用内永久删除账号</h2>
+      <p>如果你注册了可选 VibeLink 账号，可随时直接在 iOS 或 macOS 应用内通过<strong>「账号 &rarr; 删除账号（Account &rarr; Delete Account）」</strong>永久删除账号及所有关联会话令牌、已注册设备记录、已同步的 Pro 订阅权益记录、月度 <code>ai_usage</code> 计数记录和服务器内存中尚存的临时配对/匹配码。</p>
+      <p>删除操作为<strong>服务端即时彻底清除，无任何等待期或冷静期</strong>，同时会立即擦除本机 Apple 钥匙串中的会话令牌。由于 App Store 订阅计费完全由 Apple 独立管理，删除 VibeLink 账号不会自动取消已生效的 Apple 订阅，如需停止自动续费请前往<strong>「Apple 账号 &rarr; 订阅（Subscriptions）」</strong>取消。你也可随时在设备列表中单独移除任意已注册设备；删除账号后仍可继续以访客模式使用 VibeLink，并随时通过<strong>「恢复购买（Restore Purchases）」</strong>恢复有效的 Apple 订阅。</p>
+
+      <h2>3. 局域网直连、VibeLink 云端盲中继（Pro）、5G 隔空传文件与端到端加密</h2>
+      <p>在 Mac 开始共享时，VibeLinkMac 会生成一个仅存在于内存中的一次性 256 位随机配对密钥。同一 Wi-Fi 下，iPhone 或另一台 Mac 通过局域网 Bonjour（<code>_vibelink._tcp</code>）发现被控 Mac 并建立点对点 TLS 1.2 PSK 直连。在 5G 或跨网环境下，<strong>VibeLink 云端盲中继（Pro）</strong>通过内置的免配置、零知识盲中继节点自动完成转发——用户无需填写任何服务器地址或中继令牌。双方设备每次建立连接都会协商全新的临时双向 <strong>AES-256-GCM</strong> 会话密钥（通过 <strong>HKDF-SHA256</strong> 派生，并绑定房间认证数据与防重放计数器）；中继服务器绝不持有解密密钥，仅转发不透明密文，绝不可见、不解密、不存储也不记录你的画面帧、窗口画廊缩略图、霓虹激光笔轨迹、可选系统音频、手动剪贴板传输内容或键鼠操控指令。停止共享后，密钥立即销毁、内存中的匹配码立即清除、旧二维码失效。</p>
+      <p><strong>5G 端到端加密隔空传文件（5G File Drop）：</strong>当你主动通过 <strong>5G File Drop</strong> 从 iPhone 向 Mac 发送照片、文档或任意文件时，文件分片严格经由当前已建立的端到端加密通道（局域网 TLS 1.2 PSK 或跨网会话级 AES-256-GCM 盲中继）直传，并直接保存到你 Mac 本机的 <code>~/Downloads/VibeLink/</code> 目录（可自动复制本地文件路径到 Mac 剪贴板）。<strong>传输文件绝不会在 VibeLink 中继服务器上被解密、审查、缓存或留存。</strong></p>
+
+      <h2>4. 权限用途与端侧隐私控制</h2>
+      <ul>
+        <li><strong>相机（iOS）：</strong>仅用于在本地扫描 Mac 屏幕上的配对二维码，画面仅在设备端解析，不会被保存或上传。</li>
+        <li><strong>照片与文件（iOS，可选 — 5G File Drop）：</strong>仅在你通过系统选择器主动挑选照片或文件进行 <strong>5G 隔空传文件</strong> 时读取，经当前端到端加密通道直接传至你 Mac 的 <code>~/Downloads/VibeLink/</code> 目录；VibeLink 绝不会在后台扫描或上传你的相册或本地文件。</li>
+        <li><strong>麦克风与语音识别（iOS，可选）：</strong>仅在你主动点击语音按钮时通过 Apple 原生 Speech 框架将语音转为远程控制口令或输入文字，在 iOS 系统支持时优先使用端侧离线识别；原始音频不会被保存或上传至任何 VibeLink 服务器，仅当你显式触发可选的云端 AI 任务时，转写后的文本指令才会经 TLS 加密传输。</li>
+        <li><strong>本地网络（iOS 与 macOS）：</strong>仅用于在同一 Wi-Fi 局域网内发现并直连你已配对的设备（iPhone 与 Mac，或 Mac 与 Mac）。</li>
+        <li><strong>屏幕录制与可选系统音频（macOS）：</strong>仅在共享开启期间采集你选择的完整显示器或勾选窗口，用于向已配对的 iPhone 或 Mac 进行硬件加速 H.264 视频、JPEG 画面与<strong>可视化窗口画廊（Visual Window Gallery）</strong>缩略图端到端加密推流（以及严格仅在你主动开启或触发云端 AI 功能——如 AI 视觉代理、一键 AI 总结与排错或智能盯屏哨兵 AI 模式——时截取当前共享目标的截图用于实时瞬态分析）。<strong>可选 Mac 系统音频串流</strong>默认关闭；仅当你主动点击控制端的扬声器按钮时，才通过 ScreenCaptureKit 采集 Mac 系统音频，经 AAC 压缩并端到端加密后直接流式传输至已配对设备（绝不录制、存储或上传）。</li>
+        <li><strong>辅助功能 / 远程控制（macOS，可选）：</strong>仅在你主动开启远程控制时用于置前目标窗口并传递点击、滚动、文本与快捷键（含快捷宏按键），绝不会在后台监控剪贴板。</li>
+        <li><strong>手动一键剪贴板同步（iOS 与 macOS）：</strong>VibeLink <strong>绝不会</strong>在后台读取或监听你的剪贴板；仅当你主动点击<strong>「拉取 Mac 剪贴板」</strong>或<strong>「发送到 Mac 剪贴板」</strong>（或在 Mac 收到 5G File Drop 文件时按选项复制本地保存路径）时，才会传输剪贴板文本。</li>
+        <li><strong>实时霓虹激光笔与防窥黑屏幕布（macOS）：</strong><strong>实时霓虹激光笔（Live Neon Laser Pointer）</strong>在 Mac 本机屏幕渲染临时发光标注层，让你从手机实时指向演示而不点击窗口或留存坐标；<strong>防窥黑屏幕布（Privacy Curtain）</strong>在 Mac 本机屏幕显示本地纯黑遮罩以防止旁人窥屏，同时保持远程画面推流正常进行。两者均在 Mac 本地呈现，零服务器端留存。</li>
+      </ul>
+
+      <h2>5. VibeLink 云端 AI（视觉代理、一键总结与排错、智能盯屏哨兵）</h2>
+      <p>VibeLink 内置开箱即用、免配置的托管云端 AI 代理——用户无需填写任何第三方 API Key、接口地址或模型参数。免费基础版包含<strong>每月 10 次云端 AI 额度</strong>，VibeLink Pro 会员包含<strong>每月 300 次云端 AI 额度</strong>，仅通过非敏感的月度 <code>ai_usage</code> 计数器（仅月份与次数）记录用量。所有云端 AI 能力均为<strong>显式开启/触发，绝不在后台静默截屏或上传</strong>：</p>
+      <ul>
+        <li><strong>云端 AI 视觉代理（AI Vision Agent）：</strong>默认关闭。严格仅在你打开 AI 开关并主动触发语音或文字任务时，VibeLinkMac 才会截取当前共享目标的带标注 JPEG 截图，连同你的指令通过加密 <strong>TLS</strong> 发送至托管云端 AI 代理以返回具体的点击、输入或快捷键操作。</li>
+        <li><strong>一键 AI 屏幕总结与报错诊断（1-Tap AI Summary &amp; Error Debugger）：</strong>仅在你主动点击对应工作流按钮（如总结当前页面、解释终端报错或处理 IDE 弹窗）时，瞬态发送当前共享画面经 <strong>TLS</strong> 实时分析并将结果直接返回至你的设备。</li>
+        <li><strong>智能盯屏哨兵（Smart Screen Watch）：</strong>默认关闭。在 Mac 本地监测共享画面的变化或静止状态，当长时间编译、测试或 AI 编码任务完成/卡住时即时通知手机。严格仅在你主动开启盯屏哨兵的<strong>可选 AI 模式</strong>时，才会在实时分析期间经 <strong>TLS</strong> 瞬态评估画面状态以告诉你完成或中断的具体原因。</li>
+      </ul>
+      <p><strong>严格实时瞬态处理：</strong>上述所有云端 AI 能力涉及的<strong>截图、盯屏抓拍、提示词、总结与排错结果均仅在实时推理期间短暂处理，绝不落盘存储、绝不记录日志、绝不用于广告推送，也绝不用于 AI 模型训练。</strong>你随时可以点击<strong>「停止」</strong>立即中断当前 AI 任务，或随时关闭智能盯屏哨兵与 AI 开关。</p>
+
+      <h2>6. 联系方式</h2>
+      <p>如对本隐私政策有任何疑问，请通过 <a href="support.html">帮助与支持页面</a> 联系我们。</p>
+    </article>
+  </div>
+  <script>
+    const setLang = (zh) => document.body.classList.toggle('zh', zh);
+    if ((navigator.language || '').toLowerCase().startsWith('zh')) setLang(true);
+    document.getElementById('toggleLang').addEventListener('click', () => setLang(!document.body.classList.contains('zh')));
+  </script>
+</body>
+</html>

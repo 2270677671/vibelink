@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>VibeLink — Mac Dev Windows on iPhone</title>
+  <style>
+    :root {
+      --ink: #070B16;
+      --panel: #0E1629;
+      --elev: #15213B;
+      --border: rgba(186, 230, 253, 0.14);
+      --accent-border: rgba(56, 189, 248, 0.42);
+      --text: #F0F9FF;
+      --muted: #94A3B8;
+      --sapphire: #38BDF8;
+      --sapphire-deep: #0EA5E9;
+      --ice: #7DD3FC;
+      --live: #34D399;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background:
+        radial-gradient(circle at 18% 0%, rgba(14, 165, 233, 0.22), transparent 44%),
+        radial-gradient(circle at 86% 12%, rgba(99, 102, 241, 0.15), transparent 42%),
+        var(--ink);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; align-items: center; justify-content: space-between; gap: 16px; margin-bottom: 48px; }
+    .brand { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 22px; text-decoration: none; color: var(--text); }
+    .logo {
+      width: 36px; height: 36px; border-radius: 10px;
+      background: linear-gradient(135deg, var(--sapphire), var(--sapphire-deep));
+      color: var(--ink);
+      display: grid; place-items: center; font-weight: 900; font-size: 15px; letter-spacing: -1px;
+      box-shadow: 0 6px 20px rgba(14, 165, 233, 0.35);
+    }
+    nav { display: flex; align-items: center; gap: 18px; flex-wrap: wrap; }
+    nav a, .lang-btn {
+      color: var(--muted); text-decoration: none; font-size: 14px; background: none; border: none; cursor: pointer; padding: 0;
+    }
+    nav a:hover, .lang-btn:hover { color: var(--ice); }
+    .pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      font-size: 12.5px; font-weight: 600; color: var(--ice);
+      background: rgba(14, 165, 233, 0.14); border: 1px solid var(--accent-border);
+      padding: 5px 12px; border-radius: 999px; margin-bottom: 18px;
+    }
+    .dot { width: 7px; height: 7px; border-radius: 999px; background: var(--live); box-shadow: 0 0 8px rgba(52, 211, 153, 0.75); }
+    .hero { margin-bottom: 40px; }
+    h1 { font-size: clamp(32px, 5vw, 46px); line-height: 1.15; margin: 0 0 16px; letter-spacing: -0.02em; }
+    .lead { color: var(--muted); font-size: 18px; max-width: 680px; margin: 0 0 28px; }
+    .cta-row { display: flex; gap: 12px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+      padding: 13px 22px; border-radius: 13px; font-weight: 700; text-decoration: none; font-size: 15px;
+      transition: transform 0.15s ease, opacity 0.15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); opacity: 0.94; }
+    .btn-primary {
+      background: linear-gradient(135deg, var(--sapphire), var(--sapphire-deep));
+      color: var(--ink);
+      box-shadow: 0 8px 24px rgba(14, 165, 233, 0.35);
+    }
+    .btn-secondary { background: var(--panel); color: var(--ice); border: 1px solid var(--border); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin: 36px 0; }
+    .card {
+      background: linear-gradient(180deg, rgba(21, 33, 59, 0.72), rgba(14, 22, 41, 0.94));
+      border: 1px solid var(--border); border-radius: 18px; padding: 22px;
+    }
+    .card h2 { font-size: 17px; margin: 0 0 8px; color: var(--ice); }
+    .card p { margin: 0; color: var(--muted); font-size: 14.5px; }
+    .steps {
+      background: linear-gradient(180deg, rgba(21, 33, 59, 0.72), rgba(14, 22, 41, 0.94));
+      border: 1px solid var(--border); border-radius: 18px; padding: 26px; margin-top: 24px;
+    }
+    .steps h2 { margin-top: 0; font-size: 20px; color: var(--text); }
+    .steps ol { margin: 0; padding-left: 20px; color: var(--muted); }
+    .steps li { margin-bottom: 10px; }
+    .steps strong { color: var(--text); }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; color: var(--ice); }
+    footer { margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border); color: var(--muted); font-size: 13px; }
+    footer a { color: var(--ice); text-decoration: none; }
+    [data-lang="zh"] { display: none; }
+    body.zh [data-lang="en"] { display: none; }
+    body.zh [data-lang="zh"] { display: block; }
+    body.zh span[data-lang="zh"], body.zh a[data-lang="zh"] { display: inline; }
+    span[data-lang="en"], a[data-lang="en"] { display: inline; }
+    .cta-row a[data-lang="en"] { display: inline-flex; }
+    body.zh .cta-row a[data-lang="zh"] { display: inline-flex; }
+    .pill[data-lang="en"] { display: inline-flex; }
+    body.zh .pill[data-lang="zh"] { display: inline-flex; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html">
+        <span class="logo">&lt;/&gt;</span>
+        <span>VibeLink</span>
+      </a>
+      <nav>
+        <a href="support.html"><span data-lang="en">Support</span><span data-lang="zh">帮助与支持</span></a>
+        <a href="privacy.html"><span data-lang="en">Privacy</span><span data-lang="zh">隐私政策</span></a>
+        <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener"><span data-lang="en">Terms (EULA)</span><span data-lang="zh">使用条款</span></a>
+        <button class="lang-btn" id="toggleLang" type="button">中文 / EN</button>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="pill" data-lang="en"><span class="dot"></span>Free Unlimited LAN + 10 Monthly AI Credits · Optional Pro</div>
+      <div class="pill" data-lang="zh"><span class="dot"></span>局域网免费不限时 + 每月 10 次云端 AI · 可选 Pro 订阅</div>
+      <h1 data-lang="en">Mac dev windows, right in your pocket.</h1>
+      <h1 data-lang="zh">把 Mac 开发窗口装进口袋。</h1>
+      <p class="lead" data-lang="en">
+        Control your Mac coding editors, terminals, and AI coding agents from iPhone or a second Mac—with hardware-accelerated H.264 streaming, end-to-end encryption, built-in Cloud AI workflows, 5G E2EE Relay, Smart Screen Watch, 5G File Drop, and Live Sapphire Laser Pointer.
+      </p>
+      <p class="lead" data-lang="zh">
+        用 iPhone 或另一台 Mac 实时操控代码编辑器、终端与 AI 编程助手——支持硬件加速 H.264 推流、端到端加密、免配置云端 AI 总结排错、5G 加密中继、智能盯屏哨兵、5G 隔空传文件与实时光学激光笔。
+      </p>
+      <div class="cta-row">
+        <a class="btn btn-primary" href="https://github.com/2270677671/vibelink/releases/latest" data-lang="en">Download VibeLinkMac (macOS 14+)</a>
+        <a class="btn btn-primary" href="https://github.com/2270677671/vibelink/releases/latest" data-lang="zh">下载 Mac 端 VibeLinkMac (macOS 14+)</a>
+        <a class="btn btn-secondary" href="support.html" data-lang="en">Setup Guide &amp; FAQ</a>
+        <a class="btn btn-secondary" href="support.html" data-lang="zh">安装指南与常见问题</a>
+      </div>
+    </section>
+
+    <section class="grid">
+      <div class="card">
+        <h2 data-lang="en">Free Local Wi-Fi + 5G E2EE Relay</h2>
+        <h2 data-lang="zh">免费局域网直连 + 5G 加密中继</h2>
+        <p data-lang="en">Unlimited free LAN sharing over Bonjour + TLS 1.2 PSK with no account required. Upgrade to Pro for zero-config 5G Global E2EE Relay (ephemeral AES-256-GCM).</p>
+        <p data-lang="zh">局域网 Wi-Fi 免费不限时直连，免登录即可扫码操控。升级 Pro 解锁开箱即用的 5G 全球零知识加密中继（会话级 AES-256-GCM）。</p>
+      </div>
+      <div class="card">
+        <h2 data-lang="en">Built-in Cloud AI Workflows</h2>
+        <h2 data-lang="zh">免配置云端 AI 视觉与排错</h2>
+        <p data-lang="en">Zero API keys required. Summarize screens, debug terminal errors, or steer apps by voice (10 free monthly credits / 300 monthly credits with Pro).</p>
+        <p data-lang="zh">无需填写任何 API Key。一键总结屏幕、诊断终端报错堆栈或语音操控窗口（免费版 10 次/月，Pro 享 300 次/月）。</p>
+      </div>
+      <div class="card">
+        <h2 data-lang="en">Screen Watch, File Drop &amp; Laser</h2>
+        <h2 data-lang="zh">盯屏哨兵、5G 传文件与激光笔</h2>
+        <p data-lang="en">Get notified when long builds or AI coding runs finish, drop files straight to <code>~/Downloads/VibeLink/</code>, and draw live optical laser pointers without stealing focus.</p>
+        <p data-lang="zh">长编译或 AI 编码完成即时提醒，照片/日志加密直传 <code>~/Downloads/VibeLink/</code> 并复制路径，激光笔隔空批注不抢焦点。</p>
+      </div>
+    </section>
+
+    <section class="steps" id="mac-setup">
+      <h2 data-lang="en">Quick Setup</h2>
+      <h2 data-lang="zh">快速开始</h2>
+      <ol data-lang="en">
+        <li><strong>Install VibeLinkMac on Mac (macOS 14+):</strong> Download the latest release DMG from <a href="https://github.com/2270677671/vibelink/releases/latest" style="color:var(--ice)">GitHub Releases</a> and drag <code>VibeLinkMac.app</code> to Applications.</li>
+        <li><strong>Grant Permissions:</strong> Allow <em>Screen Recording</em> (required to share displays or windows), then reopen VibeLinkMac. Allow <em>Accessibility</em> if you want remote clicks, scrolling, and typing.</li>
+        <li><strong>Select &amp; Share:</strong> Pick your display or dev windows and click <em>Start Sharing</em>.</li>
+        <li><strong>Connect from iPhone:</strong> Scan the QR code, enter the 8-character Match Code, or tap your Mac in <em>My Macs</em>.</li>
+      </ol>
+      <ol data-lang="zh">
+        <li><strong>在 Mac（macOS 14+）安装 VibeLinkMac：</strong>从 <a href="https://github.com/2270677671/vibelink/releases/latest" style="color:var(--ice)">GitHub Releases</a> 下载最新版 DMG，将 <code>VibeLinkMac.app</code> 拖入「应用程序」。</li>
+        <li><strong>授予权限：</strong>按提示授予「屏幕录制」权限并重开应用；如需远程点击、滚动和输入，再按需授予「辅助功能」权限。</li>
+        <li><strong>勾选并开始共享：</strong>选择整个显示器或开发窗口，点击「开始共享」。</li>
+        <li><strong>用 iPhone 连接：</strong>扫码、输入 8 位匹配码，或在「我的 Mac」列表一键直连。</li>
+      </ol>
+    </section>
+
+    <footer>
+      <p data-lang="en">
+        VibeLink is an independent application and is not affiliated with or endorsed by OpenAI, Google, Microsoft, Apple, Anthropic, or other third-party vendors.
+        · <a href="privacy.html">Privacy Policy</a>
+        · <a href="support.html">Support</a>
+        · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (EULA)</a>
+      </p>
+      <p data-lang="zh">
+        VibeLink 为独立应用，与上述第三方软件厂商无隶属或官方合作关系。
+        · <a href="privacy.html">隐私政策</a>
+        · <a href="support.html">帮助与支持</a>
+        · <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">使用条款 (EULA)</a>
+      </p>
+    </footer>
+  </div>
+  <script>
+    const setLang = (zh) => document.body.classList.toggle('zh', zh);
+    if ((navigator.language || '').toLowerCase().startsWith('zh')) setLang(true);
+    document.getElementById('toggleLang').addEventListener('click', () => setLang(!document.body.classList.contains('zh')));
+  </script>
+</body>
+</html>

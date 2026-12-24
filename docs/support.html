@@ -1,0 +1,239 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support &amp; FAQ — VibeLink</title>
+  <style>
+    :root {
+      --ink: #070B16;
+      --panel: #0E1629;
+      --border: rgba(186, 230, 253, 0.14);
+      --text: #F0F9FF;
+      --muted: #94A3B8;
+      --mint: #7DD3FC;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      background: var(--ink);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .wrap { max-width: 780px; margin: 0 auto; padding: 32px 20px 64px; }
+    header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 36px; }
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 20px; text-decoration: none; color: var(--text); }
+    .logo { width: 32px; height: 32px; border-radius: 9px; background: var(--mint); color: var(--ink); display: grid; place-items: center; font-weight: 900; font-size: 13px; }
+    .lang-btn { color: var(--muted); background: none; border: none; cursor: pointer; font-size: 14px; }
+    .lang-btn:hover { color: var(--mint); }
+    .card { background: var(--panel); border: 1px solid var(--border); border-radius: 16px; padding: 24px; margin-bottom: 16px; }
+    h1 { margin: 0 0 20px; font-size: 28px; }
+    h2 { margin: 0 0 8px; font-size: 17px; color: var(--mint); }
+    p { margin: 0; color: var(--muted); font-size: 15px; }
+    strong { color: var(--text); }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.92em; color: var(--text); }
+    a { color: var(--mint); text-decoration: none; }
+    [data-lang="zh"] { display: none; }
+    body.zh [data-lang="en"] { display: none; }
+    body.zh [data-lang="zh"] { display: block; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="brand" href="index.html"><span class="logo">&lt;/&gt;</span><span>VibeLink</span></a>
+      <button class="lang-btn" id="toggleLang" type="button">中文 / EN</button>
+    </header>
+
+    <div data-lang="en">
+      <h1>Support &amp; FAQ</h1>
+      <div class="card">
+        <h2>Free Basic vs VibeLink Pro ($9.99/mo or $79.99/yr &mdash; Save 33%)</h2>
+        <p><strong>Free Basic</strong> includes unlimited <strong>Local Wi-Fi LAN sharing</strong>, full basic remote control (direct TLS encryption, Guest QR pairing, Auto/Smooth streaming, touch mouse/scroll, keyboard input, and <strong>Visual Window Gallery</strong> window switching), plus <strong>10 Monthly Cloud AI Credits</strong>&mdash;with no account required and no LAN time limits. Upgrading to <strong>VibeLink Pro</strong> (<strong>$9.99/month</strong> or <strong>$79.99/year &mdash; Save 33%</strong>, auto-renewable Apple subscription with Family Sharing) unlocks <strong>300 Monthly Cloud AI Credits</strong> and the full zero-config Pro suite: built-in <strong>5G Global E2EE Cloud Relay</strong>, <strong>Smart Screen Watch</strong> alerts, <strong>5G E2EE File Drop</strong>, <strong>Live Neon Laser Pointer</strong>, <strong>1-Tap AI Summary &amp; Error Debugger Workflows</strong>, <strong>1-Tap My Macs</strong>, <strong>Mac-to-Mac remote control</strong>, <strong>Ultra-Sharp 4K / 45 FPS</strong> streaming, <strong>Real-Time Mac Audio</strong>, <strong>Custom Macro Deck</strong>, <strong>Privacy Curtain</strong>, and <strong>Bidirectional Clipboard</strong>&mdash;with zero server setup and zero third-party API keys.</p>
+      </div>
+      <div class="card">
+        <h2>One Subscription, Both iPhone &amp; Mac</h2>
+        <p>You only need one <strong>VibeLink Pro</strong> subscription (<strong>$9.99/month</strong> or <strong>$79.99/year</strong> via Apple In-App Purchase on iPhone, with Apple Family Sharing supported). Subscribing on iPhone works immediately even <strong>without</strong> creating a VibeLink account. To automatically unlock Pro and your <strong>300 monthly AI credits</strong> on your Mac(s) as well, simply sign into the same optional <strong>VibeLink Account</strong> on both your iPhone and VibeLinkMac&mdash;your verified Apple entitlement syncs automatically with no extra charge.</p>
+      </div>
+      <div class="card">
+        <h2>AI Quota &amp; Monthly Reset (10 Free / 300 Pro)</h2>
+        <p><strong>Free Basic</strong> includes <strong>10 Monthly Cloud AI Credits</strong> and <strong>VibeLink Pro</strong> includes <strong>300 Monthly Cloud AI Credits</strong>, powered by VibeLink's zero-config managed cloud AI proxy (no API keys needed). Triggering an AI Vision Agent task, <strong>1-Tap AI Screen Summary</strong>, <strong>1-Tap Error Debugger</strong>, or an AI-mode <strong>Smart Screen Watch</strong> check counts against your monthly allowance, shown live on your in-app quota ring. Credits automatically reset to full on the 1st of each calendar month (unused credits do not roll over). Only a non-sensitive <code>ai_usage</code> counter (month + count) is stored&mdash;never prompts or screenshots&mdash;and unlimited local LAN remote control keeps working even if your monthly AI credits hit zero.</p>
+      </div>
+      <div class="card">
+        <h2>Managing or Canceling Your Subscription</h2>
+        <p><strong>VibeLink Pro</strong> subscriptions (<code>com.vibelink.pro.monthly</code> at <strong>$9.99/month</strong> or <code>com.vibelink.pro.yearly</code> at <strong>$79.99/year</strong>) are billed through your Apple Account and renew automatically unless canceled at least <strong>24 hours before the end of the current period</strong>. You can switch between Monthly and Annual plans or cancel anytime on iPhone via <strong>Settings &rarr; [Your Name] &rarr; Subscriptions &rarr; VibeLink</strong> (or tap <strong>Manage Subscription</strong> inside VibeLink's Account sheet), or on Mac via <strong>App Store &rarr; Account Settings &rarr; Subscriptions</strong>. After canceling, you keep full Pro access until the end of the current billing cycle, then seamlessly return to Free Basic (unlimited Local Wi-Fi + 10 monthly AI credits).</p>
+      </div>
+      <div class="card">
+        <h2>How to Restore Purchases</h2>
+        <p>Switching to a new iPhone, reinstalling VibeLink, or setting up another device on the same Apple Account? Tap <strong>Account &rarr; Restore Purchases</strong> (or tap <strong>Restore Purchases</strong> directly on the Upgrade sheet) anytime to re-verify your active StoreKit 2 Pro subscription with Apple for free. If you use an optional VibeLink Account for iPhone &harr; Mac sync, signing back in after restoring also refreshes Pro on your linked Macs.</p>
+      </div>
+      <div class="card">
+        <h2>Smart Screen Watch (Build &amp; AI Coding Sentinel)</h2>
+        <p>Walking away while Xcode compiles, tests run, or an AI coding agent works? Enable <strong>Smart Screen Watch</strong> from your active remote session to keep an eye on your Mac for you. VibeLink monitors the shared screen for completion, stillness, or changes and sends an instant alert to your iPhone when a long task finishes, stalls, or waits for approval. Optionally turn on <strong>AI Watch mode</strong> to have VibeLink transiently summarize what finished or failed in real time (uses your monthly AI quota; disabled by default and never stored or used for training).</p>
+      </div>
+      <div class="card">
+        <h2>5G E2EE File Drop (Direct to Mac ~/Downloads/VibeLink/)</h2>
+        <p>Tap <strong>File Drop</strong> on your iPhone during any local Wi-Fi or 5G Cloud Relay session to beam photos, screenshots, logs, or documents directly to your Mac. Transfers travel inside your active end-to-end encrypted session (TLS 1.2 PSK on LAN or ephemeral AES-256-GCM over Cloud Relay) and save directly into <code>~/Downloads/VibeLink/</code> on your Mac&mdash;<strong>never decrypted or stored on any relay server</strong>. VibeLink automatically copies the saved Mac file path to your clipboard so you can paste it straight into a terminal, IDE, or AI agent prompt.</p>
+      </div>
+      <div class="card">
+        <h2>Live Neon Laser Pointer</h2>
+        <p>Toggle <strong>Laser Pointer</strong> on your iPhone during a remote session and drag anywhere on the screen to draw a live glowing neon laser dot and fading trail directly on your Mac display&mdash;without clicking or stealing window focus. Perfect for live demos, pair programming, code reviews, and highlighting UI issues across the room or over 5G. Lift your finger or toggle Laser off to clear the overlay instantly.</p>
+      </div>
+      <div class="card">
+        <h2>AI Vision Agent &amp; 1-Tap AI Summary / Error Debugger Workflows</h2>
+        <p><strong>No third-party API keys, custom model URLs, or manual configuration are required.</strong> Every user gets <strong>10 free monthly AI credits</strong> (and <strong>VibeLink Pro</strong> unlocks <strong>300 monthly AI credits</strong>). Use <strong>1-Tap AI Workflows</strong> to instantly summarize long documents or logs, explain terminal stack traces and build errors, or handle IDE confirmation dialogs with a single tap&mdash;or turn on the <strong>AI Vision Agent</strong> toggle in VibeLinkMac and speak or type multi-step actions in the iPhone <strong>AI</strong> bar. Screenshots and prompts are sent over TLS strictly when you trigger a request, analyzed transiently in real time, and are never stored, logged, or used for training. Tap <strong>Stop</strong> anytime to halt execution immediately.</p>
+      </div>
+      <div class="card">
+        <h2>Visual Window Gallery</h2>
+        <p>Juggling multiple editors, terminals, simulators, and browsers on Mac? Open the <strong>Visual Window Gallery</strong> on iPhone to browse live preview thumbnails of every shared Mac window and display at a glance, then jump between targets in one tap without hunting through text lists. Gallery thumbnails travel exclusively inside your end-to-end encrypted session and are never stored on any server.</p>
+      </div>
+      <div class="card">
+        <h2>Do I need an account? How does One-Tap &ldquo;My Macs&rdquo; work?</h2>
+        <p>Creating a VibeLink account is <strong>completely optional</strong>&mdash;you can use Guest mode at any time with local Wi-Fi QR codes or temporary 8-character Match Codes. If you choose to sign in with the same optional account on your Mac(s) and iPhone (or another Mac), your sharing Macs automatically appear in the <strong>My Macs</strong> list with live online and sharing status so you can connect in one tap for both <strong>iPhone-to-Mac</strong> and <strong>Mac-to-Mac</strong> sessions without rescanning a QR code. Your session token is stored securely in Apple Keychain, and all remote media stays end-to-end encrypted with per-session AES-256-GCM keys.</p>
+      </div>
+      <div class="card">
+        <h2>How do 8-Character Short Match Codes work (even without logging in)?</h2>
+        <p>Whenever a Mac starts sharing, VibeLinkMac displays a short, easy-to-type <strong>8-character Match Code</strong> (formatted like <code>ABCD-2345</code>, omitting look-alike characters) alongside the QR code. Enter that 8-character code on your iPhone or another Mac to connect immediately&mdash;<strong>no account or login is required</strong>. Match Codes work for both Guest and signed-in sessions, live strictly in server RAM only, automatically expire, and are immediately wiped when sharing stops or on logout.</p>
+      </div>
+      <div class="card">
+        <h2>How does Mac-to-Mac remote control work (Share tab vs Control tab)?</h2>
+        <p>VibeLinkMac lets any Mac act as either the host or the controller using two tabs at the top of the window: switch to the <strong>Share</strong> tab on the Mac you want to access, pick your display or windows, optionally allow remote control, and start sharing (generating a QR code, an 8-character Match Code, and listing the Mac under <strong>My Macs</strong> if signed in). On your controlling Mac, switch to the <strong>Control</strong> tab and either click a device in <strong>My Macs</strong> (one-tap when signed in) or enter its <strong>8-character Match Code</strong> to view and control the remote Mac with hardware-accelerated H.264 video, live mouse/trackpad/keyboard input, optional system audio, and end-to-end AES-256-GCM encryption.</p>
+      </div>
+      <div class="card">
+        <h2>How do I permanently delete my VibeLink account?</h2>
+        <p>You can permanently delete your optional VibeLink account at any time directly inside either the iOS or macOS app: open <strong>Account &rarr; Delete Account</strong> and confirm. Deletion executes an <strong>instant, permanent purge with no waiting period</strong>&mdash;your account record, email, display name, hashed password, all active sessions, registered device entries, synced Pro subscription record, monthly <code>ai_usage</code> counter, and any RAM-only pairing or Match Codes are permanently deleted from the server, and your local Apple Keychain session token is wiped on-device. Note that deleting a VibeLink account does not cancel an active Apple subscription (manage or cancel auto-renewal via <strong>Apple Account &rarr; Subscriptions</strong>). You can continue using VibeLink in Guest mode afterward and always restore an active Apple subscription via <strong>Restore Purchases</strong>.</p>
+      </div>
+      <div class="card">
+        <h2>iPhone times out or cannot find my Mac</h2>
+        <p>Make sure both iPhone and Mac are connected to the same Wi-Fi network without AP / client isolation. On iPhone, open <strong>Settings &rarr; Privacy &amp; Security &rarr; Local Network</strong> (or the VibeLink app settings) and verify Local Network is enabled. On Mac, allow Local Network access for VibeLinkMac as well.</p>
+      </div>
+      <div class="card">
+        <h2>My target window does not appear in VibeLinkMac</h2>
+        <p>Keep the window open and unminimized on the active Space/desktop. By default VibeLinkMac lists coding editors and terminals first&mdash;switch the top filter to <strong>All Windows</strong> to share other apps. Once shared, all selected targets appear in the <strong>Visual Window Gallery</strong> on iPhone. If no windows appear at all, re-check Screen Recording permission in Mac System Settings and quit &amp; reopen VibeLinkMac.</p>
+      </div>
+      <div class="card">
+        <h2>Why do taps or typing say the window is blocked?</h2>
+        <p>For safety, VibeLinkMac verifies that the target window is frontmost and unobstructed at the exact point you tap. Tap <strong>Focus</strong> on iPhone first. If two windows of the same app overlap with identical size and position, bring the desired window forward manually on Mac.</p>
+      </div>
+      <div class="card">
+        <h2>How do I connect over 5G or a different Wi-Fi network? Do I need to host a server?</h2>
+        <p><strong>No server setup, no relay URLs, and no relay tokens are required.</strong> In <strong>VibeLink Pro</strong>, built-in <strong>5G Cloud Relay</strong> works out of the box with a single toggle. Simply enable 5G Cloud Relay when starting sharing on your Mac, then connect from 5G or any external Wi-Fi using an <strong>8-character Match Code</strong> or your one-tap <strong>My Macs</strong> list. Turn on <strong>Keep Mac Display Awake While Sharing</strong> if you plan to connect while away. Same-Wi-Fi sessions still prefer direct LAN connections; off-network sessions automatically route through VibeLink's zero-knowledge Cloud Relay with per-session ephemeral <strong>AES-256-GCM</strong> end-to-end encryption (the relay never sees your keys, screen, files, audio, clipboard, or input).</p>
+      </div>
+      <div class="card">
+        <h2>How do I switch between Smooth and Sharp H.264 stream quality?</h2>
+        <p>VibeLink streams your Mac screen using hardware-accelerated H.264 video (with JPEG fallback). Tap the quality switcher in the iPhone top bar to choose <strong>Auto</strong> (adapts to your link), <strong>Smooth</strong> (lower bitrate and higher frame rate for 5G or congested networks), or <strong>Sharp</strong> (higher resolution and detail, unlocking Ultra-Sharp 4K / 45 FPS on Pro for reading small code and terminal text).</p>
+      </div>
+      <div class="card">
+        <h2>How do Menu Bar background sharing and Privacy Curtain work?</h2>
+        <p>Closing the VibeLinkMac window keeps your sharing session running quietly in the macOS Menu Bar so you stay connected without leaving a window open&mdash;click the VibeLink Menu Bar icon anytime to reopen the window, toggle Privacy Curtain, or stop sharing. Turning on <strong>Privacy Curtain</strong> covers your Mac display with a local black overlay to prevent shoulder surfing while remote streaming stays active; press <code>⌃⌥⌘P</code> or use the Menu Bar menu anytime to dismiss the curtain and restore your Mac screen.</p>
+      </div>
+      <div class="card">
+        <h2>How do I use Mac System Audio, Macro Deck, and Clipboard Sync?</h2>
+        <p><strong>Mac System Audio</strong> is disabled by default&mdash;tap the <strong>Speaker</strong> button on iPhone to stream your Mac's system audio via ScreenCaptureKit with AAC compression and end-to-end encryption (never recorded or uploaded). Open the <strong>Macro Deck</strong> on iPhone for one-tap developer and window shortcuts without typing multi-key combos on a touchscreen. For <strong>Clipboard Sync</strong>, VibeLink never reads or monitors your clipboard in the background; tap <strong>Pull Mac Clipboard</strong> or <strong>Send Clipboard to Mac</strong> whenever you want to transfer clipboard text between your paired devices.</p>
+      </div>
+      <div class="card">
+        <h2>Contact Support</h2>
+        <p>Need help, want to report a bug, or have a feature request? Open an issue on <a href="https://github.com/2270677671/vibelink/issues">GitHub Issues</a> or email us at <a href="mailto:xitaowang@shu.edu.cn">xitaowang@shu.edu.cn</a>. Please include your macOS and iOS versions and whether you connected over local Wi-Fi or 5G Cloud Relay. You can also review our <a href="privacy.html">Privacy Policy</a> and <a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">Terms of Use (Apple Standard EULA)</a>.</p>
+      </div>
+    </div>
+
+    <div data-lang="zh">
+      <h1>帮助与常见问题</h1>
+      <div class="card">
+        <h2>免费基础版 vs VibeLink Pro 会员（$9.99/月 或 $79.99/年立省 33%）</h2>
+        <p><strong>免费基础版（Free Basic）</strong>包含不限时的<strong>局域网 Wi-Fi 直连共享</strong>、完整基础远程控制（同一 Wi-Fi 下通过 TLS 加密直连查看与操作 Mac 窗口或屏幕、访客扫码配对、自动/流畅画质、触控鼠标滚动、键盘输入与<strong>可视化窗口画廊</strong>切换），以及<strong>每月 10 次云端 AI 额度</strong>——无需注册账号、局域网无时长限制。订阅 <strong>VibeLink Pro 会员（自动续期订阅：$9.99/月 或 $79.99/年立省 33%，支持 Apple 家人共享）</strong>即可解锁<strong>每月 300 次云端 AI 额度</strong>及全套免配置高级功能：内置 <strong>5G 全球加密云端中继</strong>、<strong>智能盯屏哨兵（Smart Screen Watch）</strong>、<strong>5G 端到端加密隔空传文件（5G File Drop）</strong>、<strong>实时霓虹激光笔</strong>、<strong>一键 AI 屏幕总结与报错诊断工作流</strong>、<strong>一键「我的 Mac」</strong>、<strong>Mac 控 Mac（Mac-to-Mac）</strong>、<strong>高清 Sharp 4K / 45 FPS</strong> 推流、<strong>实时 Mac 系统音频</strong>、<strong>自定义快捷宏面板</strong>、<strong>防窥黑屏幕布</strong>与<strong>双向剪贴板同步</strong>——全程无需搭建服务器，也无需填写任何第三方 API Key。</p>
+      </div>
+      <div class="card">
+        <h2>一次订阅，iPhone 与 Mac 双端通用</h2>
+        <p>你只需在 iPhone 端通过 Apple 应用内购买订阅一份 <strong>VibeLink Pro</strong>（<strong>$9.99/月</strong>或<strong>$79.99/年</strong>，支持 Apple 家人共享）。在 iPhone 上订阅 Pro <strong>无需</strong>创建 VibeLink 账号即可立即生效；如需在 Mac 上同步解锁 Pro 及<strong>每月 300 次云端 AI 额度</strong>，只需在 iPhone 与 Mac 端 VibeLinkMac 登录同一个可选 <strong>VibeLink 账号</strong>，经 Apple 校验的订阅权益即会自动同步至你的 Mac，无需重复付费。</p>
+      </div>
+      <div class="card">
+        <h2>云端 AI 额度与每月重置规则（免费 10 次 / Pro 300 次）</h2>
+        <p><strong>免费基础版</strong>每月赠送 <strong>10 次云端 AI 额度</strong>，<strong>VibeLink Pro 会员</strong>每月享有 <strong>300 次云端 AI 额度</strong>，由 VibeLink 内置托管云端 AI 代理驱动（无需自备 API Key）。每次触发 AI 视觉代理任务、<strong>一键 AI 屏幕总结</strong>、<strong>一键终端报错诊断</strong>或开启<strong>智能盯屏哨兵 AI 模式</strong>检测均按次扣减当月额度，App 内提供实时剩余额度环形指示器。额度会在每个自然月 1 日自动重置（未用完额度不结转下月）。服务端仅记录非敏感的 <code>ai_usage</code> 月度计数（月份 + 次数），绝不保存提示词或截图；即使当月 AI 额度用尽，不限时的局域网远程控制与所有非 AI 功能仍可照常使用。</p>
+      </div>
+      <div class="card">
+        <h2>如何管理、切换或取消 VibeLink Pro 订阅？</h2>
+        <p><strong>VibeLink Pro</strong> 为 Apple 自动续期订阅（月度 <code>com.vibelink.pro.monthly</code> <strong>$9.99/月</strong>，年度 <code>com.vibelink.pro.yearly</code> <strong>$79.99/年</strong>），由你的 Apple 账号统一扣费。除非在当前计费周期结束前至少 <strong>24 小时</strong>关闭自动续费，订阅将自动续期。你随时可以切换月付/年付方案或取消订阅：在 iPhone 前往<strong>「设置 &rarr; [你的姓名] &rarr; 订阅 &rarr; VibeLink」</strong>（或在 VibeLink 账号页点击<strong>「管理订阅」</strong>），在 Mac 前往<strong>「App Store &rarr; 账户设置 &rarr; 订阅」</strong>。取消后你在当前已付费周期结束前仍享有完整 Pro 权益，到期后自动平滑切换回免费基础版（无限局域网直连 + 每月 10 次 AI 额度）。</p>
+      </div>
+      <div class="card">
+        <h2>如何恢复购买（Restore Purchases）？</h2>
+        <p>更换新设备、重装 VibeLink 或在同 Apple 账号的其他 iPhone 上使用时，随时点击<strong>「账号 &rarr; 恢复购买（Account &rarr; Restore Purchases）」</strong>（或在升级 Pro 弹窗中直接点击<strong>「恢复购买」</strong>），即可免费向 Apple 重新验证并恢复你有效的 StoreKit 2 订阅权益。如果你已登录可选的 VibeLink 账号进行跨端同步，恢复购买后已关联的 Mac 也会自动刷新 Pro 状态。</p>
+      </div>
+      <div class="card">
+        <h2>智能盯屏哨兵（Smart Screen Watch）如何使用？</h2>
+        <p>等待长时间 Xcode 编译、自动化测试、部署或 AI 编程助手运行，不想一直盯着屏幕？在远程会话中开启<strong>智能盯屏哨兵（Smart Screen Watch）</strong>，Mac 端会为你持续监测共享窗口或屏幕的完成、静止与变化状态，一旦任务完成、卡住或等待审批，立即向 iPhone 推送提醒。你还可以按需开启可选的 <strong>AI 盯屏模式</strong>，让 VibeLink 实时瞬态分析画面变化并告诉你具体完成或报错的内容（消耗当月 AI 额度，默认关闭，绝不存储或用于训练）。</p>
+      </div>
+      <div class="card">
+        <h2>5G 端到端加密隔空传文件（5G File Drop）如何使用？文件保存在哪里？</h2>
+        <p>在局域网 Wi-Fi 或 5G 云端中继会话中，点击 iPhone 端的<strong>「传文件（File Drop）」</strong>按钮，即可将照片、截图、日志或文档一键直传到你的 Mac。文件全程经由当前端到端加密通道（局域网 TLS 1.2 PSK 或跨网会话级 AES-256-GCM 盲中继）分片传输，并直接保存到 Mac 本机的 <code>~/Downloads/VibeLink/</code> 目录——<strong>中继服务器绝不解密、绝不留存任何文件</strong>。传输完成后，VibeLink 会自动将保存的本地文件路径复制到 Mac 剪贴板，方便你直接粘贴进终端、IDE 或 AI 提示词。</p>
+      </div>
+      <div class="card">
+        <h2>实时霓虹激光笔（Live Neon Laser Pointer）如何使用？</h2>
+        <p>在远程会话中打开 iPhone 端的<strong>霓虹激光笔（Laser Pointer）</strong>开关并在屏幕上任意滑动，即可在 Mac 屏幕上实时投射发光霓虹激光点与渐隐拖尾轨迹，完全不会误触点击或抢占窗口焦点。非常适合远程演示、结对编程、代码评审或隔空指出界面问题；松手或关闭激光笔开关即可立即清除画布叠加层。</p>
+      </div>
+      <div class="card">
+        <h2>AI 视觉代理与一键 AI 总结 / 报错诊断工作流如何使用？需要 API Key 吗？</h2>
+        <p><strong>无需任何第三方 API Key、接口地址或手动配置。</strong>每位用户每月自带 <strong>10 次免费云端 AI 额度</strong>（<strong>VibeLink Pro 会员</strong>享 <strong>300 次/月</strong>）。你既可以使用<strong>一键 AI 工作流</strong>——单击即可总结长文档/长日志、解释终端报错堆栈或辅助处理 IDE 确认弹窗——也可以在 Mac 端打开 <strong>AI 视觉代理</strong>开关并在 iPhone 语音栏切换到 <strong>AI</strong> 模式，直接语音或文字下达多步操控任务。截图与指令仅在你主动触发时经 TLS 加密发往托管云端 AI 代理进行实时瞬态分析，绝不存储、绝不记日志、绝不用于训练；执行中随时点击<strong>「停止」</strong>即可立即中断。</p>
+      </div>
+      <div class="card">
+        <h2>可视化窗口画廊（Visual Window Gallery）如何使用？</h2>
+        <p>Mac 上同时开着多个编辑器、终端、模拟器与浏览器？在 iPhone 远程界面打开<strong>可视化窗口画廊（Visual Window Gallery）</strong>，即可通过实时缩略图卡片直观预览所有已共享的 Mac 窗口与显示器，一眼找到目标并一键秒切，告别纯文字列表盲找。窗口画廊缩略图仅通过你当前的端到端加密会话直传，绝不经过服务器存储。</p>
+      </div>
+      <div class="card">
+        <h2>必须注册账号吗？「我的 Mac」一键连接如何使用？</h2>
+        <p>注册 VibeLink 账号<strong>完全可选</strong>——你可以随时在不登录的访客模式下通过局域网 Wi-Fi 扫码或临时 8 位匹配码连接。如果你选择在 Mac 与 iPhone（或另一台 Mac）上登录同一个可选账号，开启共享的 Mac 会自动出现在<strong>「我的 Mac（My Macs）」</strong>列表中并实时显示在线与共享状态，支持 <strong>iPhone 控 Mac</strong> 与 <strong>Mac 控 Mac</strong> 一键直连，无需每次重新扫码。会话令牌加密保存在本机 Apple 钥匙串中，所有远程音视频与操控流全程采用每次会话独立的端到端 AES-256-GCM 加密。</p>
+      </div>
+      <div class="card">
+        <h2>如何使用 8 位短匹配码（无需登录也可使用）？</h2>
+        <p>Mac 开启共享时，VibeLinkMac 会在二维码旁同步生成一个便于输入的 <strong>8 位短匹配码</strong>（如 <code>ABCD-2345</code>，自动剔除易混淆字符）。在 iPhone 或另一台 Mac 上输入这 8 位匹配码即可快速连接，<strong>完全无需注册或登录账号</strong>。8 位短匹配码同时支持访客模式与登录模式，严格仅保存在服务器内存（RAM）中、到期自动失效，并在停止共享或退出登录时立即彻底清除。</p>
+      </div>
+      <div class="card">
+        <h2>Mac 控 Mac（Mac-to-Mac）远程控制如何使用（共享页 vs 控制页）？</h2>
+        <p>VibeLinkMac 顶部提供两个功能标签页，任意 Mac 既可作为被控端也可作为控制端：在需要被远程访问的 Mac 上切换到<strong>「共享（Share）」</strong>标签页，选择显示器或窗口并按需开启远程控制后开始共享（将生成二维码、8 位匹配码，若已登录也会自动出现在「我的 Mac」列表中）；在用于操控的另一台 Mac 上切换到<strong>「控制（Control）」</strong>标签页，即可一键点击<strong>「我的 Mac」</strong>中的在线设备，或输入对方的 <strong>8 位短匹配码</strong>发起连接，享受硬件加速 H.264 画面、实时键鼠与滚轮控制、可选系统音频及端到端 AES-256-GCM 加密。</p>
+      </div>
+      <div class="card">
+        <h2>如何在 App 内永久删除我的 VibeLink 账号？</h2>
+        <p>你可以在 iOS 或 macOS 应用内随时永久注销并删除可选 VibeLink 账号：打开<strong>「账号 &rarr; 删除账号（Account &rarr; Delete Account）」</strong>并确认。删除操作会<strong>立即彻底生效，无任何等待期</strong>——服务端会永久清除你的账号信息、邮箱、显示名称、密码哈希、所有活跃会话、已注册设备记录、已同步的 Pro 订阅权益记录、月度 <code>ai_usage</code> 计数器及内存中尚存的配对/匹配码，同时立刻清除本机 Apple 钥匙串中的会话令牌。请注意：删除 VibeLink 账号不会自动取消已生效的 Apple 订阅（请前往<strong>「Apple 账号 &rarr; 订阅」</strong>管理或取消自动续费）。删除账号后，你仍可继续以访客模式通过局域网扫码或临时匹配码使用 VibeLink，并随时通过<strong>「恢复购买（Restore Purchases）」</strong>恢复有效的 Apple 订阅。</p>
+      </div>
+      <div class="card">
+        <h2>iPhone 连接超时或找不到 Mac</h2>
+        <p>请确认 iPhone 与 Mac 连在同一个未开启「客户端隔离（AP Isolation）」的 Wi-Fi 下。在 iPhone 的「设置 &rarr; 隐私与安全性 &rarr; 本地网络」（或 VibeLink 应用设置）中确认已允许本地网络权限，并确认 Mac 端也已放行本地网络。</p>
+      </div>
+      <div class="card">
+        <h2>在 VibeLinkMac 里看不到想共享的窗口</h2>
+        <p>请保持目标窗口在当前桌面空间中且未最小化。默认只展示精选开发工具和终端，如需共享其他软件请将顶部筛选切换为「全部窗口」。已勾选共享的目标均会在 iPhone 端<strong>可视化窗口画廊</strong>中实时展示。若列表完全为空，请检查 Mac 的「屏幕录制」权限并在授权后彻底退出重开应用。</p>
+      </div>
+      <div class="card">
+        <h2>点击或输入时提示窗口被遮挡</h2>
+        <p>为防止误操作，Mac 端会严格检查目标窗口是否处于最前且点击位置无遮挡。请先在手机端点「置前」；如果同一应用的两个窗口尺寸和位置完全重叠，请在 Mac 上手动切换置前。</p>
+      </div>
+      <div class="card">
+        <h2>如何在 5G 或不同 Wi-Fi 下使用 5G 云端中继？需要自己搭服务器吗？</h2>
+        <p><strong>无需自建服务器、无需填写中继网址，也无需任何访问令牌。</strong>在 <strong>VibeLink Pro</strong> 中，内置的 <strong>5G 云端中继</strong> 开箱即用，在 Mac 端一键打开开关即可随时跨网连接。外出时直接使用 <strong>8 位短匹配码</strong> 或<strong>「我的 Mac」</strong>列表即可一键直连（建议开启<strong>「共享期间保持 Mac 屏幕常亮」</strong>）。同一 Wi-Fi 下仍优先局域网直连，5G 或跨网时自动经由 VibeLink 零知识云端盲中继转发，全程采用每次会话独立的临时 <strong>AES-256-GCM</strong> 端到端加密（服务器绝不持有密钥，无法查看你的画面、文件、音频、剪贴板或键鼠操作）。</p>
+      </div>
+      <div class="card">
+        <h2>如何切换 H.264 流畅（Smooth）与高清（Sharp）画质？</h2>
+        <p>VibeLink 使用硬件加速 H.264 视频流传输画面（并支持自动回退至 JPEG）。你可以在 iPhone 顶部工具栏点击画质切换按钮，在<strong>「自动（Auto）」</strong>（按网络自动调节）、<strong>「流畅（Smooth）」</strong>（更低码率与更高帧率，适合 5G 或弱网环境）与<strong>「高清（Sharp）」</strong>（更高清晰度与细节，Pro 解锁超清 4K / 45 FPS，适合阅读代码与终端小字）之间随时切换。</p>
+      </div>
+      <div class="card">
+        <h2>菜单栏后台共享与防窥黑屏幕布如何使用？</h2>
+        <p>关闭 VibeLinkMac 主窗口后，共享会话仍会在 macOS 顶部菜单栏中安静运行，避免误关窗口导致断连；随时点击菜单栏中的 VibeLink 图标即可重新打开主窗口、开关防窥黑屏幕布或停止共享。开启<strong>「防窥黑屏幕布（Privacy Curtain）」</strong>后，Mac 本机屏幕会覆盖一层本地纯黑遮罩以防旁人窥屏，同时 iPhone 端仍正常保持远程推流；随时按下快捷键 <code>⌃⌥⌘P</code> 或通过顶部菜单栏即可立即解除黑屏恢复 Mac 屏幕显示。</p>
+      </div>
+      <div class="card">
+        <h2>如何使用 Mac 系统音频串流、快捷宏面板（Macro Deck）与手动剪贴板同步？</h2>
+        <p><strong>Mac 系统音频串流</strong>默认关闭，在 iPhone 端点击<strong>扬声器</strong>按钮即可开启或关闭，通过 ScreenCaptureKit 采集并经 AAC 压缩后端到端加密传输至 iPhone（绝不录制或上传）。打开 iPhone 端的<strong>快捷宏面板（Macro Deck）</strong>，可一键触发常用开发与窗口快捷键，无需在手机键盘上手动组合修饰键。<strong>剪贴板同步</strong>完全按需手动触发，VibeLink 绝不在后台读取或监听剪贴板；仅在你主动点击<strong>「拉取 Mac 剪贴板」</strong>或<strong>「发送到 Mac 剪贴板」</strong>时，才会在已配对设备间加密传输文本。</p>
+      </div>
+      <div class="card">
+        <h2>联系支持</h2>
+        <p>遇到问题、反馈 Bug 或提出建议？请前往 <a href="https://github.com/2270677671/vibelink/issues">GitHub Issues</a> 提交工单，或发送邮件至 <a href="mailto:xitaowang@shu.edu.cn">xitaowang@shu.edu.cn</a>。反馈时请附上你的 macOS 与 iOS 版本号及连接方式（局域网直连或 5G 云端中继）。另可查阅<a href="privacy.html">隐私政策</a>与<a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" target="_blank" rel="noopener">使用条款 (Apple Standard EULA)</a>。</p>
+      </div>
+    </div>
+  </div>
+  <script>
+    const setLang = (zh) => document.body.classList.toggle('zh', zh);
+    if ((navigator.language || '').toLowerCase().startsWith('zh')) setLang(true);
+    document.getElementById('toggleLang').addEventListener('click', () => setLang(!document.body.classList.contains('zh')));
+  </script>
+</body>
+</html>
